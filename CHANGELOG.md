@@ -1,5 +1,9 @@
 # Changelog
 
+## [2026.12.1] - 2026-12-15
+### Added
+- `ADMIN 📅 SCHEDULER - Calendar - v39` (#405) — bouton « Calendrier punchlines » dans l’en-tête du calendrier éditorial pour basculer vers le calendrier des punchlines (`admin.php?page=pk-punchline`).
+
 ## [2026.11.1] - 2026-11-23
 ### Added
 - `FRONTEND 📄 PAGINATION - Infinite Scroll Opt-in - v1` (#441) — défilement infini **opt-in** : la pagination serveur Kadence reste le défaut (SEO, cache, chargement) ; un bouton « Défilement infini » à côté de la pagination charge les pages `/page/N/` à 600 px du bas, avec préférence `localStorage`, déduplication, images LiteSpeed réhydratées, fin de liste et reprise sur erreur. Actif en production via Code Snippets ; l'ancien mu-plugin temporaire a été retiré du chargement.
