@@ -1,5 +1,12 @@
 # Changelog
 
+## [2026.12.3] - 2026-12-22
+### Added
+- `FRONTEND 🚪 NAV - Compte contextuel - v1` (#444) — menus secondaire et mobile contextuels : connecté → « 🚪 Déconnexion » à la place de Connexion / Inscription / Devenir premium ; l’entrée « Futur site » (`/?future_site=1`) est masquée aux visiteurs non connectés.
+### Changed
+- Menus WordPress : `Nav_1` (#701) Newsletter 📡 → ✉️ et entrée futur 🗓️ « Articles programmés » → 🚀 « Futur site » ; menu mobile (#1406) 📡 Newsletter → ✉️ Newsletter et 🗓️ Articles programmés → 🚀 Futur site.
+- `FRONTEND 🌸 FAB - Hub Flottant - v20` (#445) — ligne et toast « Articles programmés » renommés « Futur site » avec icône fusée ; masqués aux visiteurs non connectés. v19 archivée.
+
 ## [2026.12.2] - 2026-12-22
 ### Added
 - `POST ▶️ PLAYER - News Diaporama - v4` (#321) — déclencheur externe `.np-open-diaporama` : un lien portant cette classe (ex. entrée de menu) ouvre l'overlay diaporama. v3 archivée.

@@ -2,7 +2,7 @@
 
 [🇬🇧 EN](README_en.md) · [🇫🇷 FR](README.md)
 
-✨ WordPress snippet collection focused on admin productivity, publishing, and editorial workflows — version **2026.12.2**.
+✨ WordPress snippet collection focused on admin productivity, publishing, and editorial workflows — version **2026.12.3**.
 
 [Support the project on Ko-fi](https://ko-fi.com/pouark)
 
@@ -20,7 +20,8 @@
 - **Opt-in infinite scroll** — Kadence pagination stays the default (SEO, cache, loading); a "Défilement infini" button next to the pagination loads `/page/N/` pages near the bottom, with a `localStorage` preference, deduplication, rehydrated LiteSpeed images and error retry. See `snippets/canonical/FRONTEND 📄 PAGINATION - Infinite Scroll Opt-in - v1.php`.
 - **Duplicate Posts Detection** — "Doublons 🔍" page under Posts: compares titles (normalized keywords) and/or shared external URLs, groups pairs/triples (smallest groups first) with 72px thumbnails, status badge and date gaps; clicking a title opens the article in a dedicated window (face-to-face); AJAX trashing without reload + checkboxes and bulk "Trash" action. Defaults: Titles only, 70%, 12 months. A “🔍 Doublons” button is also available directly in the Posts list, alongside the annual calendar button. See `snippets/canonical/ADMIN 🧰 DETECT - Duplicates Posts - v6.php`.
 - **Search restored** — typing a character on the public site opens the full-screen Kadence search with the giant field (v4 styling restored: `15vw`, white text); the admin bar also has a field to search posts. Frontend v7 preserves rapid typing and retries until Kadence is ready when LiteSpeed loads the theme late; admin search is v5. See `snippets/canonical/POST 🔎 SEARCH - Auto - v7.php` and `snippets/canonical/ADMIN ⚙️ MENUBAR - Search - v5.php`.
-- **Action bar `v4`** — a discreet sticky bar gathers Google News, RSS, Newsletter, fullscreen Diaporama, Scheduled posts, Stats, Ko-fi and Back to top. It stays readable on desktop and scrolls horizontally on mobile. See `snippets/canonical/FRONTEND 🌸 FAB - Hub Flottant - v4.php`.
+- **FAB stack `v20`** — side floating button (right by default) with Google News, **Futur site** (`/?future_site=1`, hidden from logged-out visitors), live Stats, Ko-fi, Newsletter (`/newsletter/`), Diaporama and GTranslate. See `snippets/canonical/FRONTEND 🌸 FAB - Hub Flottant - v20.php`.
+- **Contextual account menu** — `FRONTEND 🚪 NAV - Compte contextuel - v1`: secondary and mobile menus show “🚪 Déconnexion” when logged in instead of Connexion / Inscription / Devenir premium. See `snippets/canonical/FRONTEND 🚪 NAV - Compte contextuel - v1.php`.
 
 ## 🧠 Usage
 1. Open and edit snippets in `snippets/canonical/`.
