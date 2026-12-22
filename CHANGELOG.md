@@ -1,5 +1,14 @@
 # Changelog
 
+## [2026.12.2] - 2026-12-22
+### Added
+- `POST ▶️ PLAYER - News Diaporama - v4` (#321) — déclencheur externe `.np-open-diaporama` : un lien portant cette classe (ex. entrée de menu) ouvre l'overlay diaporama. v3 archivée.
+### Changed
+- `🧭 ADMIN MENUBAR - Futur Menubar - v5` (#261) — CTA du paywall « Devenir premium » pointé vers `https://ko-fi.com/pouark` (la page `/abonnement/` de WP PK Premium n'existe plus : 404). v4 archivée.
+- Menu principal WordPress `Nav_1` (#701) : catégories et sous-menus retirés (🏆 Skills, 🛠️ Tools et leurs enfants) au profit des entrées 📊 Statistiques (`/statistiques/`), 🗓️ Articles programmés (`/?future_site=1`), 📡 Newsletter (`/newsletter/`) et ▶️ Lire en diaporama (déclencheur `.np-open-diaporama`). Entrée « Réflexions » en icône seule 🤔 dans le menu principal (libellé en `title`/`aria-label`, conservé dans le menu mobile).
+- Menu secondaire `Nav_2` (#1315) : Connexion → `/wp-login.php`, Inscription → `/wp-login.php?action=register`, Devenir prémium → `https://ko-fi.com/pouark` (alignés sur le menu mobile ; `/connexion/`, `/inscription/`, `/abonnement/` étaient des routes virtuelles de WP PK Premium, plugin absent du site).
+- Menu mobile (#1406) : catégories retirées et remplacées par Statistiques, Articles programmés, Newsletter et Lire en diaporama.
+
 ## [2026.12.1] - 2026-12-15
 ### Added
 - `ADMIN 📅 SCHEDULER - Calendar - v39` (#405) — bouton « Calendrier punchlines » dans l’en-tête du calendrier éditorial pour basculer vers le calendrier des punchlines (`admin.php?page=pk-punchline`).
